@@ -1023,7 +1023,7 @@ MCdWNew=DLh.MCdWAtScale.DR;
 MCdBNew=DLh.MCdBAtScale.DR;
 
 (* \[Psi]^2H^2D *)
-MCHl1New=ELh.MCHl3AtScale.EL;
+MCHl1New=ELh.MCHl1AtScale.EL;
 MCHl3New=ELh.MCHl3AtScale.EL;
 MCHeNew=ERh.MCHeAtScale.ER;
 MCHq1New=DLh.MCHq1AtScale.DL;
